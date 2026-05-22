@@ -1,100 +1,91 @@
-# Hi, I'm Pratham 👋
+# 👋 Hey, I'm Pratham
 
-Backend Engineer focused on building scalable, production-grade systems using Java, Spring Boot, Microservices, Cloud Infrastructure, and AI-powered workflows.
+🚀 Backend Engineer passionate about building scalable systems, cloud-native applications, microservices, and AI-powered backend workflows.
 
-I enjoy designing backend architectures, optimizing APIs, automating workflows, and building systems that solve real operational problems at scale.
+I enjoy solving real-world engineering problems through clean architecture, distributed systems, workflow automation, and production-grade backend development.
 
----
-
-# 🚀 Tech Stack
-
-### Backend
-- Java
-- Spring Boot
-- Spring Batch
-- REST APIs
-- Microservices Architecture
-
-### Cloud & DevOps
-- AWS S3
-- AWS RDS
-- AWS Elastic Beanstalk
-- Docker
-
-### Databases & Messaging
-- MySQL
-- PostgreSQL
-- Redis
-
-### AI & Emerging Technologies
-- Generative AI Applications
-- Agentic AI Workflows
-- AI-Augmented Backend Systems
-- LLM Integration Concepts
-
-### Other Technologies
-- JWT Authentication
-- Google Maps API
-- Async Processing
-- Event-Driven Workflows
+Currently exploring:
+- 🤖 Generative AI & Agentic AI Systems
+- ☁️ Cloud Infrastructure & Scalable Deployments
+- ⚡ Event-Driven Architectures
+- 🧩 Distributed Systems & Microservices
 
 ---
 
-# 💼 Featured Projects
+# ⚙️ Tech Stack
+
+## 💻 Backend Engineering
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Microservices-000000?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/SpringBatch-6DB33F?style=for-the-badge"/>
+</p>
+
+## ☁️ Cloud & DevOps
+<p>
+  <img src="https://img.shields.io/badge/AWS_S3-FF9900?style=for-the-badge&logo=amazons3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS_RDS-527FFF?style=for-the-badge&logo=amazonrds&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Elastic_Beanstalk-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+</p>
+
+## 🗄️ Databases & Caching
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
+</p>
+
+## 🤖 AI & Emerging Technologies
+<p>
+  <img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Agentic_AI-000000?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/LLM_Workflows-1E90FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/AI_Automation-FF1493?style=for-the-badge"/>
+</p>
+
+---
+
+# 🚀 Featured Projects
 
 ## 🚚 Transport Management System (TMS)
-Production-grade logistics and transportation platform focused on operational workflows, settlements, alerts, and load lifecycle management.
 
-### Highlights
-- Load lifecycle tracking system
-- JWT-based secure authentication
-- Google Maps API integration for route & distance management
+Production-grade logistics and transportation platform focused on operational workflows, settlements, notifications, and load lifecycle management.
+
+### ✨ Features
+- JWT-based authentication & authorization
+- Load lifecycle workflow tracking
+- Google Maps API integration
 - Automated settlements & document generation
-- Secure document handling using pre-signed URLs
-- AWS deployment using Elastic Beanstalk, RDS, and S3
-- Pagination, filtering, and scalable API handling
-- Event-driven alerts and notifications
+- Secure document storage using pre-signed URLs
+- Event-driven email alerts & notifications
+- Pagination & advanced filtering support
+- AWS deployment using S3, RDS & Elastic Beanstalk
 
 ---
 
 ## 🚖 Ride Booking Application
-Microservice-based ride booking platform inspired by real-world ride aggregation systems.
 
-### Highlights
+Microservice-based ride booking backend inspired by large-scale ride aggregation platforms.
+
+### ✨ Features
 - Microservices architecture
-- Service-to-service communication
 - Scalable backend workflows
 - Authentication & booking management
-- API Gateway and distributed service design concepts
-- Production-oriented backend structure
+- Service-to-service communication
+- API Gateway concepts
+- Distributed backend design patterns
 
 ---
 
-# 🤖 Current Interests
-- Generative AI for enterprise applications
-- Agentic AI systems and workflow automation
-- Cloud services and scalable infrastructure
-- Cloud-native backend architectures
-- Distributed systems and microservices
-- AI-integrated backend engineering
-- Event-driven systems and async workflows
+# 📈 What I’m Currently Exploring
 
----
-
-# 📈 Engineering Focus
-- Backend System Design
-- Scalable Distributed Systems
-- Microservices
-- Cloud-Native Applications
-- Event-Driven Architectures
-- AI-Augmented Systems
-
----
-
-# 📫 Connect With Me
-- LinkedIn: [Add Your LinkedIn]
-- Email: [Add Your Email]
-
----
-
-⭐ Passionate about building scalable backend systems, cloud-native applications, and AI-powered engineering solutions.
+```java
+while(true){
+    learn();
+    build();
+    optimize();
+    scale();
+}
